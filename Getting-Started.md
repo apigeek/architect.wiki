@@ -49,13 +49,13 @@ We actively add capabilities and fix bugs. To upgrade to the latest version, typ
 
 For more information, please read:
 
-[Example Features](../features/). 
+[Example Features](../tree/master/features/). 
 
-[Basic Dialect](../docs/vocab.md). 
+[Basic Dialect](../tree/master/docs/vocab.md). 
 
-[Advanced Dialect](../docs/advanced.md). 
+[Advanced Dialect](../tree/master/docs/advanced.md). 
 
-[Something Went Wrong](../docs/errors.md). 
+[Something Went Wrong](../tree/master/docs/errors.md). 
 
 [Web API Dialect](https://github.com/apigeek/dialect-webapi/blob/master/vocab.md). 
 
